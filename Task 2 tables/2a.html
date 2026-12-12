@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Working of HTML Tables</title>
+</head>
+<body>
+
+    <h2>1. Working of Table Tags and Attributes</h2>
+    <table border="1">
+        <tr>
+            <th>Tag / Attribute</th>
+            <th>Working / Purpose</th>
+        </tr>
+        <tr>
+            <td>&lt;table&gt;</td>
+            <td>Defines the start and end of an HTML table container.</td>
+        </tr>
+        <tr>
+            <td>&lt;tr&gt;</td>
+            <td>Table Row: Creates a horizontal row inside the table.</td>
+        </tr>
+        <tr>
+            <td>&lt;th&gt;</td>
+            <td>Table Header: Defines a header cell (bold and centered by default).</td>
+        </tr>
+        <tr>
+            <td>&lt;td&gt;</td>
+            <td>Table Data: Defines a standard cell that holds data.</td>
+        </tr>
+        <tr>
+            <td>border</td>
+            <td>Attribute of &lt;table&gt; (e.g., border="1") that draws visible borders around the table and cells.</td>
+        </tr>
+        <tr>
+            <td>rowspan</td>
+            <td>Attribute of &lt;th&gt; or &lt;td&gt; that merges multiple cells vertically across rows.</td>
+        </tr>
+        <tr>
+            <td>colspan</td>
+            <td>Attribute of &lt;th&gt; or &lt;td&gt; that merges multiple cells horizontally across columns.</td>
+        </tr>
+    </table>
+
+    <h2>2. Demonstration of border, rowspan, and colspan</h2>
+    <table border="1">
+        <tr>
+            <th colspan="3">Student Marks Sheet (colspan="3")</th>
+        </tr>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Ananya (rowspan="2")</td>
+            <td>HTML</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td colspan="2">Total Marks (colspan="2")</td>
+            <td>185</td>
+        </tr>
+    </table>
+
+</body>
+</html>

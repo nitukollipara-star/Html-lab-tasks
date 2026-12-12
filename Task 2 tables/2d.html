@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Working of HTML Frames</title>
+</head>
+<frameset cols="33%, 34%, 33%">
+    <frame name="frame1" src="pic1.jpg" noresize="noresize">
+    <frame name="frame2" noresize="noresize" src="data:text/html,
+        <h3>Frame 2: Working of HTML Frames</h3>
+        <p>HTML frames divide a browser window into multiple independent sections.</p>
+        <ul>
+            <li><b>&lt;frameset&gt;</b>: Splits the page into columns or rows.</li>
+            <li><b>&lt;frame&gt;</b>: Defines each individual section.</li>
+            <li><b>noresize</b>: Locks the frame borders so they stay fixed.</li>
+        </ul>
+    ">
+    <frame name="frame3" noresize="noresize" src="data:text/html,
+        <h3>Frame 3: Hyperlink</h3>
+        <p>Click below to open the website:</p>
+        <a href='https://wikipedia.org' target='_blank'>Visit Wikipedia</a>
+    ">
+    <noframes>
+        <body>
+            Your browser does not support frames.
+        </body>
+    </noframes>
+</frameset>
+</html>
